@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background-color: #0F4C75;
+    color: #2C2C2C;
+    font-family: 'Inter', system-ui, sans-serif;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection { background: rgba(50, 130, 184, 0.3); color: #fff; }
+}
+
+@layer utilities {
+  .glass-ocean {
+    background: rgba(255, 252, 247, 0.08);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 252, 247, 0.15);
+  }
+
+  .glass-ocean-light {
+    background: rgba(255, 252, 247, 0.85);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 252, 247, 0.4);
+  }
+
+  .glass-dark {
+    background: rgba(15, 76, 117, 0.6);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(187, 225, 250, 0.15);
+  }
+
+  .text-ocean-gradient {
+    background: linear-gradient(135deg, #BBE1FA 0%, #EAF9FF 50%, #BBE1FA 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-sunset-gradient {
+    background: linear-gradient(135deg, #FFD6A5 0%, #FEC5BB 50%, #D4AF37 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gold-gradient {
+    background: linear-gradient(135deg, #D4AF37 0%, #E8C96E 50%, #D4AF37 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .ocean-shadow {
+    box-shadow: 0 8px 40px rgba(15, 76, 117, 0.3), 0 2px 12px rgba(50, 130, 184, 0.15);
+  }
+
+  .ocean-shadow-lg {
+    box-shadow: 0 20px 80px rgba(15, 76, 117, 0.4), 0 8px 30px rgba(50, 130, 184, 0.2);
+  }
+
+  .gold-glow {
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.3), 0 0 60px rgba(212, 175, 55, 0.1);
+  }
+}
+
+/* Wave SVG animation */
+.wave-animate {
+  animation: wave 6s ease-in-out infinite;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #0F4C75; }
+::-webkit-scrollbar-thumb { background: rgba(187, 225, 250, 0.4); border-radius: 2px; }
+
+html { scroll-behavior: smooth; }
